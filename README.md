@@ -10,7 +10,7 @@ DataShield est une application d'analyse automatique du niveau de sensibilité d
 - Identifier les informations sensibles.
 - Déterminer leur niveau de sensibilité.
 - Justifier les résultats de classification.
-- Générer des recommandations de protection.
+- Générer des recommandations de protection. 
 
 ## Technologies prévues
 
